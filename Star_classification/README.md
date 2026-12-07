@@ -62,4 +62,5 @@ To run this project, you'll need the following tools:
 
 4. **Run the script**: After setting up the environment, execute the MATLAB script:
    ```matlab
-   star_classification.m
+   star_classification
+   ```
